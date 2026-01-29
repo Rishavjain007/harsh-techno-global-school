@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - Harsh Techno Global School</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header with Navigation -->
+    <header class="header">
+      <div class="container">
+        <div class="logo-container">
+          <div class="logo">HT</div>
+          <div class="school-name">
+            <h2>Harsh Techno Global School</h2>
+            <p>CBSE English Medium</p>
+          </div>
+
+          <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+
+        <nav class="navbar">
+          <ul class="nav-menu" id="navMenu">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="admissions.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="facilities.html">Facilities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Photo Gallery</h1>
+        <p>Capturing Moments of Learning, Growth & Joy</p>
+      </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter section-padding">
+      <div class="container">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">
+            All Photos
+          </button>
+          <button class="filter-btn" data-filter="campus">Campus</button>
+          <button class="filter-btn" data-filter="classroom">
+            Classroom Activities
+          </button>
+          <button class="filter-btn" data-filter="sports">
+            Sports & Games
+          </button>
+          <button class="filter-btn" data-filter="events">
+            Events & Celebrations
+          </button>
+          <button class="filter-btn" data-filter="activities">
+            Co-curricular Activities
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid section-padding">
+      <div class="container">
+        <div class="gallery-container">
+          <!-- Campus Images -->
+          <div class="gallery-item campus">
+            <img
+              src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="School building"
+            />
+            <div class="gallery-overlay">
+              <h3>School Campus</h3>
+              <p>Our beautiful school building with spacious playground</p>
+            </div>
+          </div>
+
+          <div class="gallery-item classroom">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w-800&q=80"
+              alt="Classroom teaching"
+            />
+            <div class="gallery-overlay">
+              <h3>Interactive Classroom</h3>
+              <p>Students engaged in classroom learning activities</p>
+            </div>
+          </div>
+
+          <div class="gallery-item sports">
+            <img
+              src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Sports day"
+            />
+            <div class="gallery-overlay">
+              <h3>Annual Sports Day</h3>
+              <p>Students participating in various sports events</p>
+            </div>
+          </div>
+
+          <div class="gallery-item events">
+            <img
+              src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Annual day celebration"
+            />
+            <div class="gallery-overlay">
+              <h3>Annual Day Celebration</h3>
+              <p>Cultural performances by students</p>
+            </div>
+          </div>
+
+          <div class="gallery-item activities">
+            <img
+              src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Art exhibition"
+            />
+            <div class="gallery-overlay">
+              <h3>Art & Craft Exhibition</h3>
+              <p>Showcasing creative talents of our students</p>
+            </div>
+          </div>
+
+          <div class="gallery-item classroom">
+            <img
+              src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Smart classroom"
+            />
+            <div class="gallery-overlay">
+              <h3>Smart Classroom Session</h3>
+              <p>Technology-enabled interactive learning</p>
+            </div>
+          </div>
+
+          <div class="gallery-item campus">
+            <img
+              src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="School library"
+            />
+            <div class="gallery-overlay">
+              <h3>School Library</h3>
+              <p>Students exploring books in our well-stocked library</p>
+            </div>
+          </div>
+
+          <div class="gallery-item sports">
+            <img
+              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Yoga session"
+            />
+            <div class="gallery-overlay">
+              <h3>Yoga & Meditation</h3>
+              <p>Students practicing yoga for physical and mental wellness</p>
+            </div>
+          </div>
+
+          <div class="gallery-item events">
+            <img
+              src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Science exhibition"
+            />
+            <div class="gallery-overlay">
+              <h3>Science Exhibition</h3>
+              <p>Students demonstrating science projects</p>
+            </div>
+          </div>
+
+          <div class="gallery-item activities">
+            <img
+              src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Music class"
+            />
+            <div class="gallery-overlay">
+              <h3>Music & Dance Class</h3>
+              <p>Students learning music and dance forms</p>
+            </div>
+          </div>
+
+          <div class="gallery-item classroom">
+            <img
+              src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Computer class"
+            />
+            <div class="gallery-overlay">
+              <h3>Computer Lab Session</h3>
+              <p>Students learning digital skills</p>
+            </div>
+          </div>
+
+          <div class="gallery-item events">
+            <img
+              src="https://images.unsplash.com/photo-1492684223066-dd23140edf6d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+              alt="Independence day"
+            />
+            <div class="gallery-overlay">
+              <h3>Independence Day Celebration</h3>
+              <p>Patriotic performances by students</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-load">
+          <button class="btn btn-outline" id="loadMore">
+            Load More Photos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section class="video-gallery section-padding bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">School Videos</h2>
+          <p class="section-subtitle">Experience HTGS Through Videos</p>
+        </div>
+
+        <div class="video-container">
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                alt="Virtual tour"
+              />
+              <div class="play-button">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+            <h3>Virtual School Tour</h3>
+            <p>Take a virtual tour of our campus and facilities</p>
+          </div>
+
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                alt="Annual day"
+              />
+              <div class="play-button">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+            <h3>Annual Day Highlights</h3>
+            <p>Highlights from our recent annual day celebrations</p>
+          </div>
+
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img
+                src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                alt="Sports day"
+              />
+              <div class="play-button">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+            <h3>Sports Day 2023</h3>
+            <p>Exciting moments from our annual sports day</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <h3>HTGS</h3>
+              <h4>Harsh Techno Global School</h4>
+            </div>
+            <p>
+              An English Medium Co-Educational School following CBSE pattern
+              from Play Group to Class VIII.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="academics.html">Academics</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 1213, Jamna Dairy, Sodala,
+                Jaipur – 302006
+              </li>
+              <li><i class="fas fa-phone"></i> +91-9610833355</li>
+              <li><i class="fas fa-phone"></i> 0141-4977244</li>
+              <li><i class="fas fa-envelope"></i> harshtrgschool@gmail.com</li>
+              <li><i class="fas fa-globe"></i> www.htgschool.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Harsh Techno Global School. All Rights Reserved. | Run
+            by Harsh Education Foundation, Jaipur
+          </p>
+          <p>Founder & Director: Mr. Suraj Yadav | Principal: Sushila Yadav</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+      <div class="lightbox-content">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightboxImage" src="" alt="" />
+        <div class="lightbox-caption">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDescription"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

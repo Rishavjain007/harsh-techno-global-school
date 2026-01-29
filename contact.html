@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Harsh Techno Global School</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header with Navigation -->
+    <header class="header">
+      <div class="container">
+        <div class="logo-container">
+          <div class="logo">HT</div>
+          <div class="school-name">
+            <h2>Harsh Techno Global School</h2>
+            <p>CBSE English Medium</p>
+          </div>
+
+          <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+
+        <nav class="navbar">
+          <ul class="nav-menu" id="navMenu">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="admissions.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="facilities.html">Facilities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get in Touch with HTGS Administration</p>
+      </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info section-padding">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Visit Our Campus</h3>
+            <p>1213, Jamna Dairy, Sodala, Jaipur – 302006, Rajasthan, India</p>
+            <a href="#map" class="contact-link"
+              >View on Map <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3>Call Us</h3>
+            <p>+91-9610833355</p>
+            <p>0141-4977244</p>
+            <p>+91-9587949050</p>
+            <p>+91-9571772211</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email Us</h3>
+            <p>harshtrgschool@gmail.com</p>
+            <p>admissions@htgschool.com</p>
+            <p>info@htgschool.com</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>School Hours</h3>
+            <p><strong>Office Hours:</strong> 8:00 AM - 4:00 PM (Mon-Sat)</p>
+            <p><strong>School Timing:</strong> 8:30 AM - 2:30 PM (Mon-Fri)</p>
+            <p><strong>Visiting Hours:</strong> 10:00 AM - 1:00 PM (Mon-Sat)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="contact-form-map section-padding bg-light">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-form-container">
+            <h2>Send Us a Message</h2>
+            <p>
+              Have questions about admissions, facilities, or anything else?
+              Send us a message and we'll respond as soon as possible.
+            </p>
+
+            <form class="form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Your Name *</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="contactName"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Email Address *</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="contactEmail"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="contactPhone"
+                    name="contactPhone"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject">Subject *</label>
+                  <select id="contactSubject" name="contactSubject" required>
+                    <option value="">Select Subject</option>
+                    <option value="admission">Admission Inquiry</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="fee">Fee Structure</option>
+                    <option value="facilities">Facilities Information</option>
+                    <option value="feedback">Feedback/Suggestion</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Your Message *</label>
+                <textarea
+                  id="contactMessage"
+                  name="contactMessage"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="map-container" id="map">
+            <h2>Find Us on Map</h2>
+            <div class="map-placeholder">
+              <div class="map-content">
+                <h3>Harsh Techno Global School</h3>
+                <p>
+                  1213, Jamna Dairy, Sodala, Jaipur – 302006, Rajasthan, India
+                </p>
+                <div class="map-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1585569549457-6ce3c2c6c1f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                    alt="Map location"
+                  />
+                  <div class="map-overlay">
+                    <a
+                      href="https://goo.gl/maps/example"
+                      target="_blank"
+                      class="btn btn-outline"
+                      >Open in Google Maps</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Department Contacts -->
+    <section class="departments section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Department Contacts</h2>
+          <p class="section-subtitle">Connect with Specific Departments</p>
+        </div>
+
+        <div class="department-grid">
+          <div class="department-card">
+            <h3>Admissions Office</h3>
+            <p>
+              For admission inquiries, campus tours, and application process
+            </p>
+            <div class="department-contact">
+              <p><i class="fas fa-phone"></i> +91-9610833355</p>
+              <p><i class="fas fa-envelope"></i> admissions@htgschool.com</p>
+            </div>
+          </div>
+
+          <div class="department-card">
+            <h3>Principal's Office</h3>
+            <p>
+              For academic matters, feedback, and appointment with Principal
+            </p>
+            <div class="department-contact">
+              <p><i class="fas fa-phone"></i> 0141-4977244</p>
+              <p><i class="fas fa-envelope"></i> principal@htgschool.com</p>
+            </div>
+          </div>
+
+          <div class="department-card">
+            <h3>Accounts & Fees</h3>
+            <p>For fee payments, fee structure, and financial matters</p>
+            <div class="department-contact">
+              <p><i class="fas fa-phone"></i> +91-9587949050</p>
+              <p><i class="fas fa-envelope"></i> accounts@htgschool.com</p>
+            </div>
+          </div>
+
+          <div class="department-card">
+            <h3>Transport Office</h3>
+            <p>
+              For school bus routes, pick-up/drop points, and transport fees
+            </p>
+            <div class="department-contact">
+              <p><i class="fas fa-phone"></i> +91-9571772211</p>
+              <p><i class="fas fa-envelope"></i> transport@htgschool.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section-padding bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Quick Answers to Common Questions</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>What are the school timings?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The school timing is from 8:30 AM to 2:30 PM, Monday to Friday.
+                Office hours are from 8:00 AM to 4:00 PM, Monday to Saturday.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>What is the admission process?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The admission process involves submitting the application form,
+                attending an interaction session (for Play Group to Class I) or
+                written assessment (for Class II onwards), and completing the
+                admission formalities upon selection.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Does the school provide transport facilities?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, we provide safe and reliable transport facilities with
+                GPS-enabled buses, trained drivers, and female attendants.
+                Transport routes cover major areas of Jaipur.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>What curriculum does the school follow?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Harsh Techno Global School follows the Central Board of
+                Secondary Education (CBSE) curriculum from Play Group to Class
+                VIII, with a focus on holistic development.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>What are the safety measures in place?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                We have CCTV surveillance throughout the campus, trained
+                security staff, fire safety equipment, regular safety drills,
+                and a well-equipped medical room with first aid facilities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <h3>HTGS</h3>
+              <h4>Harsh Techno Global School</h4>
+            </div>
+            <p>
+              An English Medium Co-Educational School following CBSE pattern
+              from Play Group to Class VIII.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="academics.html">Academics</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+              <li><a href="facilities.html">Facilities</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 1213, Jamna Dairy, Sodala,
+                Jaipur – 302006
+              </li>
+              <li><i class="fas fa-phone"></i> +91-9610833355</li>
+              <li><i class="fas fa-phone"></i> 0141-4977244</li>
+              <li><i class="fas fa-envelope"></i> harshtrgschool@gmail.com</li>
+              <li><i class="fas fa-globe"></i> www.htgschool.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Harsh Techno Global School. All Rights Reserved. | Run
+            by Harsh Education Foundation, Jaipur
+          </p>
+          <p>Founder & Director: Mr. Suraj Yadav | Principal: Sushila Yadav</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
